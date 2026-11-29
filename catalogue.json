@@ -932,6 +932,23 @@
             "manual_only": false,
             "versions": [
                 {
+                    "version": "1.1.0",
+                    "requirements": {
+                        "php": "^8.4.1",
+                        "cms": ">=0.0.1"
+                    },
+                    "games": {
+                        "supported": [
+                            "*"
+                        ]
+                    },
+                    "download": {
+                        "url": "https://github.com/Kraftink-CMS/Plugin-Vote/releases/download/v1.1.0/vote-1.1.0.zip",
+                        "sha256": "f7173c34eb9ee41ab7d8484a55bd0977454ac338d49f00213301925cde2dc816"
+                    },
+                    "changelog": "## Changes\n\n- feat\\(vote\\): add Private Server and update Serveur Privé to API v2 ([`22d8fe6`](https://github.com/Kraftink-CMS/Plugin-Vote/commit/22d8fe6ddb919db24de3dd9cd5959e4084983349))\n\n[Full comparison](https://github.com/Kraftink-CMS/Plugin-Vote/compare/v1.0.1...22d8fe6ddb919db24de3dd9cd5959e4084983349)"
+                },
+                {
                     "version": "1.0.1",
                     "requirements": {
                         "php": "^8.4.1",
