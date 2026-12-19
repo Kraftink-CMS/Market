@@ -439,11 +439,11 @@
                             "*"
                         ]
                     },
+                    "changelog": "## Changes\n\n- feat\\(payments\\): guide Stripe and PayPal setup ([`5c8500b`](https://github.com/Kraftink-CMS/Plugin-Shop/commit/5c8500bb7843cf48cf0ac18d9e02dc41ba43aa11))\n\n[Full comparison](https://github.com/Kraftink-CMS/Plugin-Shop/compare/v1.0.1...5c8500bb7843cf48cf0ac18d9e02dc41ba43aa11)",
                     "download": {
                         "url": "https://github.com/Kraftink-CMS/Plugin-Shop/releases/download/v1.1.0/shop-1.1.0.zip",
                         "sha256": "e1cff5ec06050ef22f0474195f25e5d83688349aa20beffad3deb4c8f6b617d4"
-                    },
-                    "changelog": "## Changes\n\n- feat\\(payments\\): guide Stripe and PayPal setup ([`5c8500b`](https://github.com/Kraftink-CMS/Plugin-Shop/commit/5c8500bb7843cf48cf0ac18d9e02dc41ba43aa11))\n\n[Full comparison](https://github.com/Kraftink-CMS/Plugin-Shop/compare/v1.0.1...5c8500bb7843cf48cf0ac18d9e02dc41ba43aa11)"
+                    }
                 },
                 {
                     "version": "1.0.1",
@@ -456,11 +456,11 @@
                             "*"
                         ]
                     },
+                    "changelog": "## Changes\n\n- docs\\(market\\): add English and French listing ([`4317296`](https://github.com/Kraftink-CMS/Plugin-Shop/commit/431729681be373e4c213e0bba98288e5ecbd18e9))\n\n[Full comparison](https://github.com/Kraftink-CMS/Plugin-Shop/compare/v1.0.0...431729681be373e4c213e0bba98288e5ecbd18e9)",
                     "download": {
                         "url": "https://github.com/Kraftink-CMS/Plugin-Shop/releases/download/v1.0.1/shop-1.0.1.zip",
                         "sha256": "b85410f3b2eb23026cae00ddadab1262bff693ec785083fbf95619c340f638de"
-                    },
-                    "changelog": "## Changes\n\n- docs\\(market\\): add English and French listing ([`4317296`](https://github.com/Kraftink-CMS/Plugin-Shop/commit/431729681be373e4c213e0bba98288e5ecbd18e9))\n\n[Full comparison](https://github.com/Kraftink-CMS/Plugin-Shop/compare/v1.0.0...431729681be373e4c213e0bba98288e5ecbd18e9)"
+                    }
                 },
                 {
                     "version": "1.0.0",
@@ -473,11 +473,11 @@
                             "*"
                         ]
                     },
+                    "changelog": "## Changes\n\n- feat: add Shop for KraftInk ([`125f705`](https://github.com/Kraftink-CMS/Plugin-Shop/commit/125f70595235500cfb4e1f67a33c8f761ad442cc))\n- Initial commit ([`9c64ffb`](https://github.com/Kraftink-CMS/Plugin-Shop/commit/9c64ffb676366e542de937178eeb669e340edfe0))\n\n[Full history](https://github.com/Kraftink-CMS/Plugin-Shop/commits/ce49a2ff63df4f3092551cf37d30ee153f85a45a)",
                     "download": {
                         "url": "https://github.com/Kraftink-CMS/Plugin-Shop/releases/download/v1.0.0/shop-1.0.0.zip",
                         "sha256": "e3f56206e26930e107434c73dbc98d5e407aa504ee970622448f8c91c392185c"
-                    },
-                    "changelog": "## Changes\n\n- feat: add Shop for KraftInk ([`125f705`](https://github.com/Kraftink-CMS/Plugin-Shop/commit/125f70595235500cfb4e1f67a33c8f761ad442cc))\n- Initial commit ([`9c64ffb`](https://github.com/Kraftink-CMS/Plugin-Shop/commit/9c64ffb676366e542de937178eeb669e340edfe0))\n\n[Full history](https://github.com/Kraftink-CMS/Plugin-Shop/commits/ce49a2ff63df4f3092551cf37d30ee153f85a45a)"
+                    }
                 }
             ]
         },
